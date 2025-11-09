@@ -1,7 +1,6 @@
 # System Maintenance Toolkit (Advanced)
 
 A Bash-based command-line toolkit for basic Linux system administration tasks.
-This project is suitable for BCA-level college projects.
 
 ## Features
 - System Information (CPU, Memory, Disk)
